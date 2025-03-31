@@ -1,0 +1,72 @@
+<html>
+<head>
+    <title>Study Plan</title>
+    <style>
+        body { 
+          font-family: times, sans-serif; margin: 20px;
+          padding: 20px; 
+          background-color: white; 
+          }
+        h1, h2 { 
+          text-align: center; 
+          color: navy; 
+        }
+        .container { 
+          max-width: 900px; 
+          margin: 0 auto; 
+          padding: 20px; 
+          background: white; 
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+          border-radius: 10px;
+        }
+        .section { 
+          padding: 20px; 
+          margin-bottom: 20px; 
+          background: white; 
+          border-radius: 8px;
+        }
+        .week-header { 
+          background: green; 
+          color: white; 
+          padding: 10px; 
+          text-align: center; 
+          border-radius: 8px 8px 0 0;
+          }
+        ul { 
+          padding-left: 20px;
+          }
+        .footer { 
+          text-align: center; 
+          margin-top: 20px; 
+          font-size: 14px; 
+          color: navy;
+          font-weight:bold;
+          }
+    </style>
+</head>
+<body>
+        <h1>Three-Week Study Plan</h1><div class="section">
+    <div class="section">
+        <div class="week-header"><h2>Week 3: Intensive Revision & Final Strengthening</h2></div>
+        <p>The final week focuses on rigorous revision and problem-solving. Work on past papers and critical analysis to solidify your knowledge.</p>
+        <ul>
+            <li><strong>Calculus 3:</strong> Past Paper Questions on Differentiation & Limits</li>
+            <li><strong>Calculus 2:</strong> Solving Advanced Integral Problems</li>
+            <li><strong>Classical Mechanics:</strong> Solving Physics Problems on Motion & Forces</li>
+            <li><strong>Probability & Statistics:</strong> Regression Analysis, Data Interpretation</li>
+            <li><strong>Computer Systems:</strong> Revision on System Security & Virtualization</li>
+            <li><strong>Computer Studies 2:</strong> Implementing Data Structures (Stacks, Queues)</li>
+            <li><strong>Website Development:</strong> Finalizing Projects & Debugging</li>
+            <li><strong>Psychology of Learning:</strong> Educational Psychology Applications</li>
+            <li><strong>Philosophy & Sociology of Education:</strong> Case Studies & Critical Analysis</li>
+            <li><strong>Introductory Arabic:</strong> Conversational Practice & Writing Exercises</li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        <p>Stay focused and disciplined. You got this!</p>
+    </div>
+</div>
+
+</body>
+</html>
